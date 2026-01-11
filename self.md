@@ -1,0 +1,3 @@
+- Task Management API v1.0.0: REST API for CRUD task operations with async PostgreSQL
+- Key wins: FastAPI + SQLModel setup, full test coverage, type-safe schemas, Neon deployment, env-based config
+- Learned: asyncpg nuances, pytest async patterns, Pydantic v2 validation
